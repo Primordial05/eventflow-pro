@@ -1,0 +1,12 @@
+RewriteEngine On
+
+# Prevent direct image hotlinking in uploads folder
+RewriteCond %{HTTP_REFERER} !^$
+RewriteCond %{HTTP_REFERER} !^http(s)?://%{HTTP_HOST} [NC]
+RewriteRule ^uploads/.*\.(jpg|jpeg|png|gif)$ - [F,NC,L]
+
+# Ensure PHP errors are off
+php_flag display_errors Off
+
+# Set the default charset to UTF-8
+AddDefaultCharset UTF-8

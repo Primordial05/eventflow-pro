@@ -1,0 +1,16 @@
+# Database credentials
+includes/db.php
+
+# Uploaded files
+uploads/events/
+uploads/avatars/
+
+# Export files
+exports/
+
+# PHP logs
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
